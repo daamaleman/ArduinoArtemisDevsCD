@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basti\\OneDrive\\Documents\\Programming\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA3D40E-DDEC-430A-A027-9A44C27C9B0F}|..\\..\\..\\Source\\documents\\c#\\SugarStock.csproj|c:\\users\\basti\\onedrive\\documents\\programming\\menu_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAA3D40E-DDEC-430A-A027-9A44C27C9B0F}|..\\..\\..\\Source\\documents\\c#\\SugarStock.csproj|solutionrelative:menu_principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA3D40E-DDEC-430A-A027-9A44C27C9B0F}|SugarStock.csproj|c:\\users\\basti\\source\\documents\\c#\\files\\txt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA3D40E-DDEC-430A-A027-9A44C27C9B0F}|SugarStock.csproj|C:\\Users\\basti\\source\\documents\\c#\\forms\\forms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAA3D40E-DDEC-430A-A027-9A44C27C9B0F}|SugarStock.csproj|c:\\users\\basti\\source\\documents\\c#\\forms\\ordenar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1533048680:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TXT.cs",
+              "DocumentMoniker": "C:\\Users\\basti\\source\\documents\\c#\\Files\\TXT.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\documents\\c#\\Files\\TXT.cs",
+              "ToolTip": "C:\\Users\\basti\\source\\documents\\c#\\Files\\TXT.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\documents\\c#\\Files\\TXT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T16:01:40.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu_principal.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\basti\\OneDrive\\Documents\\Programming\\Menu_principal.cs",
+              "RelativeDocumentMoniker": "Menu_principal.cs",
+              "ToolTip": "C:\\Users\\basti\\OneDrive\\Documents\\Programming\\Menu_principal.cs [Design]",
+              "RelativeToolTip": "Menu_principal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T15:57:52.331Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ORDENAR.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\basti\\source\\documents\\c#\\FORMs\\ORDENAR.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\documents\\c#\\FORMs\\ORDENAR.cs",
+              "ToolTip": "C:\\Users\\basti\\source\\documents\\c#\\FORMs\\ORDENAR.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\source\\documents\\c#\\FORMs\\ORDENAR.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T15:18:49.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Forms.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\basti\\source\\documents\\c#\\FORMs\\Forms.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\documents\\c#\\FORMs\\Forms.cs",
+              "ToolTip": "C:\\Users\\basti\\source\\documents\\c#\\FORMs\\Forms.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\source\\documents\\c#\\FORMs\\Forms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-15T15:16:39.793Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
